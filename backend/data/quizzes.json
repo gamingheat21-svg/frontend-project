@@ -1,0 +1,67 @@
+[
+  {
+    "id": "1774811229874",
+    "title": "Science",
+    "questions": [
+      {
+        "id": "1774811172092",
+        "text": "what is react ",
+        "options": [
+          "lib of javascript",
+          "a framework",
+          "both of these",
+          "none of these"
+        ],
+        "correctOptionIndex": 2
+      }
+    ],
+    "createdBy": "1774811169632"
+  },
+  {
+    "id": "1774812003908",
+    "title": "data structure ",
+    "questions": [
+      {
+        "id": "1774811908753",
+        "text": "what is diff between graph and tree",
+        "options": [
+          "tree is not joint and graph is joins",
+          "no of neij",
+          "kfvb",
+          "lksfbv"
+        ],
+        "correctOptionIndex": 0
+      },
+      {
+        "id": "1774811972693",
+        "text": "what is stack algo work on",
+        "options": [
+          "fifo",
+          "lifo",
+          "sjf",
+          "none of these"
+        ],
+        "correctOptionIndex": 1
+      }
+    ],
+    "createdBy": "1774811169632"
+  },
+  {
+    "id": "1774812993105",
+    "title": "jbkjv",
+    "questions": [
+      {
+        "id": "1774812978344",
+        "text": "blkb;kb",
+        "options": [
+          "ljblj",
+          ",mb l",
+          "mb",
+          ",mb ."
+        ],
+        "correctOptionIndex": 0
+      }
+    ],
+    "createdBy": "1774811169632"
+  }
+]

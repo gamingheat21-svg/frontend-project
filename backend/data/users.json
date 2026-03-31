@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1774811070017",
+    "name": "Aryan Pathania",
+    "email": "Pathaniaaryan790@gmail.com",
+    "password": "Pass$word34",
+    "role": "student"
+  },
+  {
+    "id": "1774811169632",
+    "name": "surjeet",
+    "email": "surjeet123@gmail.com",
+    "password": "surjeet",
+    "role": "admin"
+  },
+  {
+    "id": "1774812192700",
+    "name": "ashish Mahal",
+    "email": "ashish123@gmail.com",
+    "password": "12345678",
+    "role": "student"
+  }
+]
